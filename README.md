@@ -15,7 +15,7 @@
 2. В параметрах v2rayN вставьте ссылку ниже в поле «Источник правил маршрутизации» (Routing rules source). Сохраните параметры.
 3. Откройте настройки маршрутизации, нажмите «Импорт расширенных правил» (Import advanced rules) и выберите нужную стратегию с префиксом BDP. Так её проще отличить от локального профиля.
 
-[Ссылка на template.json для v2rayN](https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/v2rayN/template.json)
+[Ссылка на template.json для v2rayN](https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/template.json)
 
 Для отдельной стратегии можно импортировать её JSON напрямую из файла или по ссылке на этот JSON. В профиле `ru-blocked` при таком импорте задайте `IPOnDemand`, как в каталоге.
 
