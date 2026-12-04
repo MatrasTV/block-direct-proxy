@@ -2,20 +2,20 @@
   "version": "bdp-1",
   "routingItems": [
     {
-      "remarks": "· adblock",
+      "remarks": "adblock",
       "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/adblock.json"
     },
     {
-      "remarks": "· ru-direct/all-vpn",
+      "remarks": "ru-direct/all-vpn",
       "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/ru-direct_all-vpn.json"
     },
     {
-      "remarks": "· ru-blocked",
+      "remarks": "ru-blocked",
       "domainStrategy": "IPOnDemand",
       "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/ru-blocked.json"
     },
     {
-      "remarks": "· all-vpn",
+      "remarks": "all-vpn",
       "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/all-vpn.json"
     }
   ]
