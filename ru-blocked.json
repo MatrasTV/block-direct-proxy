@@ -1,0 +1,62 @@
+[
+  {
+    "outboundTag": "direct",
+    "protocol": [
+      "bittorrent"
+    ],
+    "enabled": true,
+    "remarks": "Торрент напрямую"
+  },
+  {
+    "port": "",
+    "outboundTag": "block",
+    "domain": [
+      "geosite:category-ads-all"
+    ],
+    "enabled": true,
+    "remarks": "Блокировка рекламы"
+  },
+  {
+    "port": "",
+    "outboundTag": "direct",
+    "domain": [
+      "domain:remontka.pro",
+      "domain:kodikplayer.com",
+      "geosite:steam",
+      "geosite:discord",
+      "geosite:youtube"
+    ],
+    "enabled": true,
+    "remarks": "Исключения напрямую"
+  },
+  {
+    "port": "",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ],
+    "domain": [
+      "geosite:private"
+    ],
+    "enabled": true,
+    "remarks": "Приват напрямую"
+  },
+  {
+    "port": "",
+    "outboundTag": "proxy",
+    "ip": [
+      "geoip:ru-blocked"
+    ],
+    "domain": [
+      "geosite:ru-blocked"
+    ],
+    "enabled": true,
+    "remarks": "Заблокированное в прокси"
+  },
+  {
+    "port": "0-65535",
+    "outboundTag": "direct",
+    "enabled": true,
+    "remarks": "Остальное напрямую"
+  }
+]

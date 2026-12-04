@@ -1,0 +1,22 @@
+{
+  "version": "bdp-1",
+  "routingItems": [
+    {
+      "remarks": "BDP · adblock",
+      "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/adblock.json"
+    },
+    {
+      "remarks": "BDP · ru-direct/all-vpn",
+      "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/ru-direct_all-vpn.json"
+    },
+    {
+      "remarks": "BDP · ru-blocked",
+      "domainStrategy": "IPOnDemand",
+      "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/ru-blocked.json"
+    },
+    {
+      "remarks": "BDP · all-vpn",
+      "url": "https://raw.githubusercontent.com/MatrasTV/block-direct-proxy/main/all-vpn.json"
+    }
+  ]
+}
